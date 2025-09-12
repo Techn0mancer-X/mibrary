@@ -19,7 +19,7 @@
   },
   "homepage": "https://github.com/KoltanHuget/project-3-socket#readme",
   "dependencies": {
-    "nodemon": "^2.0.15",
-    "socket.io": "^4.4.1"
+    "nodemon": "^2.0.22",
+    "socket.io": "^4.8.1"
   }
 }
